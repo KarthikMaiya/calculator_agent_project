@@ -1,0 +1,23 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Azure Functions local settings
+local.settings.json
+
+# Azure Developer CLI local state
+.azure/
+
+# VS Code local state
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
