@@ -4,6 +4,7 @@ import asyncio
 import os
 
 from agent_framework import Agent
+from azure.ai.agentserver.core.tasks import set_resilient_tasks_enabled
 from agent_framework.foundry import FoundryChatClient
 from agent_framework_foundry_hosting import FoundryToolbox, ResponsesHostServer
 from azure.identity import DefaultAzureCredential
@@ -14,6 +15,7 @@ load_dotenv()
 
 
 async def main():
+    set_resilient_tasks_enabled(True)
     credential = DefaultAzureCredential()
 
     # FoundryToolbox resolves the toolbox endpoint from the environment
