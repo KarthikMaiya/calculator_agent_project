@@ -1,3 +1,12 @@
 {
-  "projectId": "9050f892-7ec9-414f-b6ba-5a1e67c05dde"
+  "projectId": "9050f892-7ec9-414f-b6ba-5a1e67c05dde",
+  "hostedAgentDeployOptions": {
+    "deploymentMethod": "zip",
+    "zipPackageMode": "remote",
+    "zipRuntime": "python_3_13",
+    "zipEntryPoint": [
+      "python",
+      "main.py"
+    ]
+  }
 }
