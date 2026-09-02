@@ -6,12 +6,9 @@ app = func.FunctionApp(
 
 
 @app.mcp_tool()
-def multiply(context: func.MCPToolContext):
+def multiply(a: float, b: float) -> float:
     """
     Multiplies two numbers and returns the result.
     """
-
-    a = context.tool_arguments.get("a")
-    b = context.tool_arguments.get("b")
 
     return a * b

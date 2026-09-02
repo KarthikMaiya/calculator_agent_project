@@ -16,11 +16,7 @@ else:
 
 
 async def route(operation: str, arguments: dict):
-    """
-    Deterministically routes an operation to a tool in Foundry Toolbox.
-
-    The LLM is NOT involved in this function.
-    """
+    
 
     credential = DefaultAzureCredential()
 
@@ -34,5 +30,6 @@ async def route(operation: str, arguments: dict):
         if isinstance(result, list) and result and getattr(result[0], "text", None) is not None:
             return result[0].text
         return result
+        
 
     raise ValueError(f"Unsupported operation: {operation}")

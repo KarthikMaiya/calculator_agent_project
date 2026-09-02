@@ -16,7 +16,6 @@ local.settings.json
 .azure/
 
 # VS Code local state
-.vscode/
 
 # OS files
 .DS_Store
